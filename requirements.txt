@@ -1,0 +1,10 @@
+torch==2.11.0
+transformers==5.13.0
+peft==0.19.1
+accelerate==1.14.0
+safetensors==0.8.0
+numpy==2.3.2
+pandas==3.0.3
+PyYAML==6.0.2
+tqdm==4.66.2
+openai==2.44.0

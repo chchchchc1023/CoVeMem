@@ -1,0 +1,41 @@
+# Shared CoVeMem configuration for all four InstructRec datasets.
+
+seed: 42
+
+memory:
+  embed_dim: 64
+  llm_model_name: Qwen/Qwen2.5-7B-Instruct
+  llm_torch_dtype: bfloat16
+  trust_remote_code: false
+
+lora:
+  llm_model_name: Qwen/Qwen2.5-7B-Instruct
+  torch_dtype: bfloat16
+  trust_remote_code: false
+
+  train_batch_size: 16
+  gradient_accumulation_steps: 1
+  num_workers: 0
+
+  projector_bottleneck_dim: 256
+  projector_hidden_dim: 1024
+  projector_dropout: 0.0
+  lora_lr: 5.0e-6
+  weight_decay: 0.01
+  grad_clip: 1.0
+
+  lora_rank: 4
+  lora_alpha: 8
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+
+  max_prompt_length: 2048
+  validation_n_users: 400
+  logging_steps: 100
+
+eval:
+  batch_size: 8

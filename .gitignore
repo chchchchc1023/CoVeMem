@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+results/*
+!results/.gitkeep
+data/processed/*/instructrec-*.inter
+data/processed/*/instructrec-*.meta
+data/processed/*/instructrec-*.instruction
+data/processed/*/instructrec-*.text
+data/processed/*/*.pkl
+data/processed/*/statistics.txt
+data/instructrec/
+*.log
+.DS_Store
+._*
